@@ -1,34 +1,25 @@
 # Hi, I'm Nouman Nizami 👋
 
-## GRC & Compliance Specialist | ISO 27001 · NIS2 · GDPR · Third-Party Risk Assessment
+## Cybersecurity & GRC Specialist | ISO/IEC 27001 · NIS2 · GDPR · Third-Party Risk · Industrial IT/OT
 
-I am a cybersecurity and GRC specialist whose career in compliance, audit readiness and risk management began in 2010, from BRC and retailer audits and supplier risk in the UK to ISO/IEC 27001 and NIS2 governance.
+I'm a Cybersecurity & GRC Specialist with a multidisciplinary professional background spanning 16 years across regulatory compliance, risk management, industrial automation, technical project coordination and information security.
 
-I am a certified PECB ISO/IEC 27001 Lead Implementer (Provisional) and hold CompTIA Security+.
+I began in technical compliance in the United Kingdom in 2010, progressing into senior responsibilities involving retailer audits, supplier risk management, regulatory compliance, corrective actions and management reporting. I then delivered independent GRC and compliance consulting across international business environments, supporting governance frameworks, data protection, risk assessment and regulatory requirements.
 
-I build risk registers, gap analyses and remediation roadmaps, map regulatory requirements to controls and prepare audit evidence.
+I built hands-on industrial experience on a mechanical engineering foundation, coordinating technical projects, leading multidisciplinary teams, managing quality and conformity requirements, and overseeing technical documentation and customer handover.
 
-My skills include third-party risk management, access governance (JML, SoD), CAPA and root-cause analysis, policy development and management reporting.
-
-I have delivered independent GRC consulting for clients in the United States and Italy, covering GDPR, third-party risk, internal controls and regulatory compliance.
-
-I also bring a solid background in industrial automation and mechanical engineering.
-
-My focus is on ISMS implementation, risk-based decision-making and continuous improvement.
+Today I combine operational understanding of industrial systems with cybersecurity governance, information security management and risk-based decision-making. I bridge business requirements, regulatory obligations and practical IT/OT security controls, translating technical and compliance requirements into actionable measures, audit evidence and continuous improvement.
 
 ---
 
-## 🎓 Certifications & Training
+## 🎓 Certifications & Education
 
 - CompTIA Security+ (SY0-701)
-- ISO/IEC 27001 Lead Implementer (Provisional) — PECB
-- Master in Cybersecurity & Ethical Hacking (Professional Program) — EPICODE Institute of Technology
-- Diploma in Mechanical Engineering
-
-## In progress:
-
-ISO/IEC 42001 Lead Implementer — PECB
-Cloud Computing Infrastructure — EPICODE Institute of Technology
+- ISO/IEC 27001 Provisional Implementer — PECB
+- In progress: ISO/IEC 42001 Lead Implementer
+- Master in Cybersecurity & Ethical Hacking (Professional Program) — EPICODE Institute of Technology, 2025 – 2026
+- Diploma of Associate Engineer, Mechanical Technology — Combined Institute of Technology, 2005 – 2008
+- IT / Telecommunications studies (one year) — IPSIA, 2004 – 2005
 
 ---
 
@@ -45,7 +36,7 @@ Cloud Computing Infrastructure — EPICODE Institute of Technology
 - Identity & Access Management (IAM)
 - Third-Party & ICT Risk
 - Security Operations & Incident Response
-- Industrial & OT Cybersecurity
+- Industrial & OT Cybersecurity (IEC 62443, CRA)
 
 ---
 
@@ -61,7 +52,7 @@ A structured portfolio of synthetic enterprise case studies demonstrating practi
 - **[NIS2 — Cybersecurity Risk Assessment](https://github.com/Nouman-J-Nizami/NIS2-Cybersecurity-Risk-Assessment)**  
   Enterprise cybersecurity assessment covering governance, incident reporting, supply-chain security, risk management, and regulatory requirements.
 
-- **[DORA — ICT Risk & Operational Resilience Assessment](https://github.com/Nouman-J-Nizami/DORA-ICT-Risk-Operational-Resilience-Assessment)**  
+- **[DORA — ICT Risk & Operational Resilience Assessment](https://github.com/Nouman-J-Nizami/DORA-ICT-Risk-Operational-Resilience)**  
   Digital operational resilience assessment covering ICT risk, third-party risk, resilience testing, incident management, and recovery.
 
 - **[GDPR — Privacy Risk Assessment](https://github.com/Nouman-J-Nizami/GDPR-Privacy-Risk-Assessment)**  
@@ -109,7 +100,7 @@ Areas include:
 
 **Security Testing**
 
-`Burp Suite` `Metasploit` `Kali Linux` `DVWA` `OWASP`
+`Burp Suite` `Metasploit` `Kali Linux` `DVWA` `OWASP` `pfSense` `Windows Server / Active Directory` `Python`
 
 **Security & Risk**
 
@@ -117,7 +108,7 @@ Areas include:
 
 **Governance & Compliance**
 
-`ISO/IEC 27001` `NIS2` `DORA` `GDPR` `ISO/IEC 42001` `GRC` `Risk Assessment` `Control Mapping` `ISMS` `IAM`
+`ISO/IEC 27001` `IEC 62443` `CRA` `NIS2` `DORA` `GDPR` `ISO/IEC 42001` `GRC` `Risk Assessment` `Control Mapping` `ISMS` `IAM`
 
 ---
 
